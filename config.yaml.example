@@ -1,0 +1,23 @@
+browser:
+  max_parallel: 3
+  # Application flow (run_application): visible vs headless Chrome.
+  headless: false
+  # Scout/read_page browser (separate from apply browser).
+  scout_headless: true
+  stealth_mode: true
+  min_delay_seconds: 2
+  max_delay_seconds: 5
+
+application:
+  auto_submit: false
+  screenshot_on_error: true
+  retry_failed: true
+  max_retries: 2
+  # Optional LLM navigator for Greenhouse Apply/Next/Review.
+  use_llm_navigator: false
+
+llm:
+  model: gemini/gemini-2.5-flash
+  max_tokens: 2048
+  requests_per_minute: 15
+  max_iterations: 20

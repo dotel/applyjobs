@@ -1,0 +1,902 @@
+[
+  {
+    "company": "Affirm",
+    "url": "https://boards.greenhouse.io/affirm",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Airbnb",
+    "url": "https://boards.greenhouse.io/airbnb",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Airtable",
+    "url": "https://boards.greenhouse.io/airtable",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Algolia",
+    "url": "https://boards.greenhouse.io/algolia",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Amplitude",
+    "url": "https://boards.greenhouse.io/amplitude",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Anduril",
+    "url": "https://boards.greenhouse.io/andurilindustries",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Anthropic",
+    "url": "https://boards.greenhouse.io/anthropic",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Arize AI",
+    "url": "https://jobs.lever.co/arizeai",
+    "ats": "lever"
+  },
+  {
+    "company": "Asana",
+    "url": "https://boards.greenhouse.io/asana",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Assembled",
+    "url": "https://jobs.lever.co/assembled",
+    "ats": "lever"
+  },
+  {
+    "company": "Attentive",
+    "url": "https://boards.greenhouse.io/attentive",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Benchling",
+    "url": "https://boards.greenhouse.io/benchling",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Block",
+    "url": "https://boards.greenhouse.io/block",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Browserbase",
+    "url": "https://jobs.lever.co/browserbase",
+    "ats": "lever"
+  },
+  {
+    "company": "Brex",
+    "url": "https://boards.greenhouse.io/brex",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Buildkite",
+    "url": "https://boards.greenhouse.io/buildkite",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Canva",
+    "url": "https://jobs.lever.co/canva",
+    "ats": "lever"
+  },
+  {
+    "company": "Carta",
+    "url": "https://jobs.lever.co/carta",
+    "ats": "lever"
+  },
+  {
+    "company": "Chainalysis",
+    "url": "https://boards.greenhouse.io/chainalysis",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Checkr",
+    "url": "https://jobs.lever.co/checkr",
+    "ats": "lever"
+  },
+  {
+    "company": "Chime",
+    "url": "https://boards.greenhouse.io/chime",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Chronosphere",
+    "url": "https://boards.greenhouse.io/chronosphere",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Cloudflare",
+    "url": "https://boards.greenhouse.io/cloudflare",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Cockroach Labs",
+    "url": "https://boards.greenhouse.io/cockroachlabs",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Coda",
+    "url": "https://jobs.lever.co/coda",
+    "ats": "lever"
+  },
+  {
+    "company": "Coinbase",
+    "url": "https://boards.greenhouse.io/coinbase",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Confluent",
+    "url": "https://boards.greenhouse.io/confluent",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Contentful",
+    "url": "https://boards.greenhouse.io/contentful",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Coursera",
+    "url": "https://boards.greenhouse.io/coursera",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Covariant",
+    "url": "https://jobs.lever.co/covariant",
+    "ats": "lever"
+  },
+  {
+    "company": "Cribl",
+    "url": "https://boards.greenhouse.io/cribl",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Databricks",
+    "url": "https://boards.greenhouse.io/databricks",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Datadog",
+    "url": "https://boards.greenhouse.io/datadog",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "dbt Labs",
+    "url": "https://boards.greenhouse.io/dbtlabs",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Deepgram",
+    "url": "https://boards.greenhouse.io/deepgram",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Descript",
+    "url": "https://jobs.lever.co/descript",
+    "ats": "lever"
+  },
+  {
+    "company": "Discord",
+    "url": "https://boards.greenhouse.io/discord",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "DoorDash",
+    "url": "https://boards.greenhouse.io/doordashusa",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Dropbox",
+    "url": "https://boards.greenhouse.io/dropbox",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Duolingo",
+    "url": "https://boards.greenhouse.io/duolingo",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Elastic",
+    "url": "https://boards.greenhouse.io/elastic",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "ElevenLabs",
+    "url": "https://boards.greenhouse.io/elevenlabs",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Etsy",
+    "url": "https://boards.greenhouse.io/etsy",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Faire",
+    "url": "https://boards.greenhouse.io/faire",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Fastly",
+    "url": "https://boards.greenhouse.io/fastly",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Figma",
+    "url": "https://boards.greenhouse.io/figma",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Fivetran",
+    "url": "https://jobs.lever.co/fivetran",
+    "ats": "lever"
+  },
+  {
+    "company": "Flexport",
+    "url": "https://boards.greenhouse.io/flexport",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Flock Safety",
+    "url": "https://boards.greenhouse.io/flocksafety",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Gem",
+    "url": "https://jobs.lever.co/gem",
+    "ats": "lever"
+  },
+  {
+    "company": "GitLab",
+    "url": "https://boards.greenhouse.io/gitlab",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Glean",
+    "url": "https://boards.greenhouse.io/glean",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Gorgias",
+    "url": "https://jobs.lever.co/gorgias",
+    "ats": "lever"
+  },
+  {
+    "company": "Gusto",
+    "url": "https://boards.greenhouse.io/gusto",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Handshake",
+    "url": "https://boards.greenhouse.io/handshake",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Harness",
+    "url": "https://boards.greenhouse.io/harness",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "HashiCorp",
+    "url": "https://boards.greenhouse.io/hashicorp",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Hinge Health",
+    "url": "https://boards.greenhouse.io/hingehealth",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Honeycomb",
+    "url": "https://jobs.lever.co/honeycomb",
+    "ats": "lever"
+  },
+  {
+    "company": "HubSpot",
+    "url": "https://boards.greenhouse.io/hubspotjobs",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Hugging Face",
+    "url": "https://boards.greenhouse.io/huggingface",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Instacart",
+    "url": "https://boards.greenhouse.io/instacart",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Intercom",
+    "url": "https://boards.greenhouse.io/intercom",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Ironclad",
+    "url": "https://boards.greenhouse.io/ironclad",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Klarna",
+    "url": "https://boards.greenhouse.io/klarna",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Kong",
+    "url": "https://boards.greenhouse.io/kong",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Labelbox",
+    "url": "https://boards.greenhouse.io/labelbox",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "LangChain",
+    "url": "https://jobs.lever.co/langchain",
+    "ats": "lever"
+  },
+  {
+    "company": "LaunchDarkly",
+    "url": "https://boards.greenhouse.io/launchdarkly",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Linear",
+    "url": "https://jobs.lever.co/linear",
+    "ats": "lever"
+  },
+  {
+    "company": "LiveRamp",
+    "url": "https://boards.greenhouse.io/liveramp",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Lyft",
+    "url": "https://boards.greenhouse.io/lyft",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Marqeta",
+    "url": "https://boards.greenhouse.io/marqeta",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Metabase",
+    "url": "https://boards.greenhouse.io/metabase",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Metronome",
+    "url": "https://jobs.lever.co/metronome",
+    "ats": "lever"
+  },
+  {
+    "company": "Mercury",
+    "url": "https://jobs.lever.co/mercury",
+    "ats": "lever"
+  },
+  {
+    "company": "Miro",
+    "url": "https://boards.greenhouse.io/miro",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "MixPanel",
+    "url": "https://boards.greenhouse.io/mixpanel",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Modern Treasury",
+    "url": "https://boards.greenhouse.io/moderntreasury",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "MongoDB",
+    "url": "https://boards.greenhouse.io/mongodb",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Monte Carlo",
+    "url": "https://jobs.lever.co/montecarlodata",
+    "ats": "lever"
+  },
+  {
+    "company": "Mux",
+    "url": "https://boards.greenhouse.io/mux",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Mysten Labs",
+    "url": "https://jobs.lever.co/mystenlabs",
+    "ats": "lever"
+  },
+  {
+    "company": "Navan",
+    "url": "https://boards.greenhouse.io/tripactions",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Netlify",
+    "url": "https://jobs.lever.co/netlify",
+    "ats": "lever"
+  },
+  {
+    "company": "Niantic",
+    "url": "https://jobs.lever.co/niantic",
+    "ats": "lever"
+  },
+  {
+    "company": "Notion",
+    "url": "https://boards.greenhouse.io/notion",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Nuro",
+    "url": "https://boards.greenhouse.io/nuro",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Okta",
+    "url": "https://boards.greenhouse.io/okta",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "OpenAI",
+    "url": "https://boards.greenhouse.io/openai",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Opendoor",
+    "url": "https://boards.greenhouse.io/opendoor",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Orca Security",
+    "url": "https://jobs.lever.co/orcasecurity",
+    "ats": "lever"
+  },
+  {
+    "company": "Outreach",
+    "url": "https://boards.greenhouse.io/outreach",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "PagerDuty",
+    "url": "https://boards.greenhouse.io/pagerduty",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Palantir",
+    "url": "https://boards.greenhouse.io/palantir",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Perplexity AI",
+    "url": "https://jobs.lever.co/perplexityai",
+    "ats": "lever"
+  },
+  {
+    "company": "Persona",
+    "url": "https://boards.greenhouse.io/persona",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Pilot",
+    "url": "https://jobs.lever.co/pilot",
+    "ats": "lever"
+  },
+  {
+    "company": "Pinecone",
+    "url": "https://jobs.lever.co/pinecone",
+    "ats": "lever"
+  },
+  {
+    "company": "Pinterest",
+    "url": "https://boards.greenhouse.io/pinterest",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Plaid",
+    "url": "https://boards.greenhouse.io/plaid",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "PostHog",
+    "url": "https://boards.greenhouse.io/posthog",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Postman",
+    "url": "https://boards.greenhouse.io/postman",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Productboard",
+    "url": "https://boards.greenhouse.io/productboard",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Procore",
+    "url": "https://boards.greenhouse.io/procore",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Quora",
+    "url": "https://boards.greenhouse.io/quora",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Ramp",
+    "url": "https://boards.greenhouse.io/ramp",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Reddit",
+    "url": "https://boards.greenhouse.io/reddit",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Render",
+    "url": "https://jobs.lever.co/render",
+    "ats": "lever"
+  },
+  {
+    "company": "Replit",
+    "url": "https://jobs.lever.co/replit",
+    "ats": "lever"
+  },
+  {
+    "company": "Retool",
+    "url": "https://boards.greenhouse.io/retool",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Rippling",
+    "url": "https://boards.greenhouse.io/rippling",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Rivian",
+    "url": "https://boards.greenhouse.io/rivian",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Robinhood",
+    "url": "https://boards.greenhouse.io/robinhood",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Runway",
+    "url": "https://jobs.lever.co/runwayml",
+    "ats": "lever"
+  },
+  {
+    "company": "Samsara",
+    "url": "https://boards.greenhouse.io/samsara",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Sardine",
+    "url": "https://jobs.lever.co/sardine",
+    "ats": "lever"
+  },
+  {
+    "company": "Scale AI",
+    "url": "https://boards.greenhouse.io/scaleai",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Sentry",
+    "url": "https://jobs.lever.co/getsentry",
+    "ats": "lever"
+  },
+  {
+    "company": "Shield AI",
+    "url": "https://boards.greenhouse.io/shieldai",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Sigma Computing",
+    "url": "https://boards.greenhouse.io/sigmacomputing",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "SingleStore",
+    "url": "https://boards.greenhouse.io/singlestore",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Skydio",
+    "url": "https://boards.greenhouse.io/skydio",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Smartsheet",
+    "url": "https://boards.greenhouse.io/smartsheet",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Snorkel AI",
+    "url": "https://jobs.lever.co/snorkel",
+    "ats": "lever"
+  },
+  {
+    "company": "Snyk",
+    "url": "https://boards.greenhouse.io/snyk",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Socure",
+    "url": "https://boards.greenhouse.io/socure",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "SoFi",
+    "url": "https://boards.greenhouse.io/sofi",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Sourcegraph",
+    "url": "https://jobs.lever.co/sourcegraph",
+    "ats": "lever"
+  },
+  {
+    "company": "Spotify",
+    "url": "https://boards.greenhouse.io/spotify",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Spring Health",
+    "url": "https://boards.greenhouse.io/springhealth",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Starburst",
+    "url": "https://boards.greenhouse.io/starburst",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Statsig",
+    "url": "https://jobs.lever.co/statsig",
+    "ats": "lever"
+  },
+  {
+    "company": "Stripe",
+    "url": "https://boards.greenhouse.io/stripe",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Supabase",
+    "url": "https://boards.greenhouse.io/supabase",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Tailscale",
+    "url": "https://boards.greenhouse.io/tailscale",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Tanium",
+    "url": "https://boards.greenhouse.io/tanium",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Temporal",
+    "url": "https://jobs.lever.co/temporal",
+    "ats": "lever"
+  },
+  {
+    "company": "ThoughtSpot",
+    "url": "https://boards.greenhouse.io/thoughtspot",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Thumbtack",
+    "url": "https://boards.greenhouse.io/thumbtack",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Toast",
+    "url": "https://boards.greenhouse.io/toast",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Together AI",
+    "url": "https://jobs.lever.co/together",
+    "ats": "lever"
+  },
+  {
+    "company": "Twelve Labs",
+    "url": "https://jobs.lever.co/twelvelabs",
+    "ats": "lever"
+  },
+  {
+    "company": "Twilio",
+    "url": "https://boards.greenhouse.io/twilio",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Twitch",
+    "url": "https://boards.greenhouse.io/twitch",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Typeform",
+    "url": "https://boards.greenhouse.io/typeform",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "UiPath",
+    "url": "https://boards.greenhouse.io/uipath",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Unstructured",
+    "url": "https://jobs.lever.co/unstructured",
+    "ats": "lever"
+  },
+  {
+    "company": "Vanta",
+    "url": "https://boards.greenhouse.io/vanta",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Vercel",
+    "url": "https://jobs.lever.co/vercel",
+    "ats": "lever"
+  },
+  {
+    "company": "Verkada",
+    "url": "https://boards.greenhouse.io/verkada",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Weaviate",
+    "url": "https://jobs.lever.co/weaviate",
+    "ats": "lever"
+  },
+  {
+    "company": "Webflow",
+    "url": "https://boards.greenhouse.io/webflow",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Weights & Biases",
+    "url": "https://jobs.lever.co/wandb",
+    "ats": "lever"
+  },
+  {
+    "company": "Whatnot",
+    "url": "https://boards.greenhouse.io/whatnot",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Wix",
+    "url": "https://boards.greenhouse.io/wix",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "WorkOS",
+    "url": "https://jobs.lever.co/workos",
+    "ats": "lever"
+  },
+  {
+    "company": "Writer",
+    "url": "https://jobs.lever.co/writer",
+    "ats": "lever"
+  },
+  {
+    "company": "Yelp",
+    "url": "https://boards.greenhouse.io/yelp",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Zendesk",
+    "url": "https://boards.greenhouse.io/zendesk",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Zipline",
+    "url": "https://boards.greenhouse.io/zipline",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Zscaler",
+    "url": "https://boards.greenhouse.io/zscaler",
+    "ats": "greenhouse"
+  },
+  {
+    "company": "Adobe",
+    "url": "https://careers.adobe.com/us/en/search-results",
+    "ats": "unknown"
+  },
+  {
+    "company": "Amazon",
+    "url": "https://www.amazon.jobs/en/search?base_query=software+engineer&job_type=Full-Time",
+    "ats": "unknown"
+  },
+  {
+    "company": "Apple",
+    "url": "https://jobs.apple.com/en-us/search?team=software-and-services-SWSV",
+    "ats": "unknown"
+  },
+  {
+    "company": "Google",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/?category=SOFTWARE_ENGINEERING",
+    "ats": "unknown"
+  },
+  {
+    "company": "Intel",
+    "url": "https://jobs.intel.com/en/search#q=software%20engineer&t=Jobs",
+    "ats": "unknown"
+  },
+  {
+    "company": "Meta",
+    "url": "https://www.metacareers.com/jobs?offices%5B0%5D=Engineering",
+    "ats": "unknown"
+  },
+  {
+    "company": "Microsoft",
+    "url": "https://jobs.careers.microsoft.com/global/en/search?q=software+engineer&lc=United%20States",
+    "ats": "unknown"
+  },
+  {
+    "company": "Netflix",
+    "url": "https://jobs.netflix.com/search?team=Engineering",
+    "ats": "unknown"
+  },
+  {
+    "company": "Nvidia",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "ats": "workday"
+  },
+  {
+    "company": "Oracle",
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/jobs?keyword=software+engineer",
+    "ats": "unknown"
+  },
+  {
+    "company": "Salesforce",
+    "url": "https://careers.salesforce.com/en/jobs/?search=software+engineer",
+    "ats": "unknown"
+  },
+  {
+    "company": "ServiceNow",
+    "url": "https://careers.servicenow.com/en/jobs/?search=software+engineer",
+    "ats": "unknown"
+  },
+  {
+    "company": "Shopify",
+    "url": "https://www.shopify.com/careers/search?keywords=engineer&sort=relevance",
+    "ats": "unknown"
+  },
+  {
+    "company": "Snowflake",
+    "url": "https://careers.snowflake.com/us/en/search-results?keywords=software+engineer",
+    "ats": "unknown"
+  },
+  {
+    "company": "Tesla",
+    "url": "https://www.tesla.com/careers/search#/?query=software+engineer&department=engineering",
+    "ats": "unknown"
+  },
+  {
+    "company": "Uber",
+    "url": "https://www.uber.com/us/en/careers/list/?query=software+engineer&department=Engineering",
+    "ats": "unknown"
+  },
+  {
+    "company": "X (Twitter)",
+    "url": "https://careers.x.com/en/roles?categories=Engineering",
+    "ats": "unknown"
+  },
+  {
+    "company": "Zoom",
+    "url": "https://careers.zoom.us/jobs",
+    "ats": "unknown"
+  }
+]

@@ -1,0 +1,54 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Runtime config (copy config.yaml.example → config.yaml to set up)
+config.yaml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# User uploads (contain PII)
+uploads/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Screenshots and test artifacts
+screenshots/
+
+# Claude Code local settings
+.claude/settings.local.json
